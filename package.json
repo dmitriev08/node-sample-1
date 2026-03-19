@@ -1,0 +1,16 @@
+{
+  "name": "vibe-parser-simple-app",
+  "version": "1.0.0",
+  "description": "Простое приложение на Node.js с HTTP-сервером",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "simple",
+    "example"
+  ],
+  "author": "",
+  "license": "MIT"
+}
